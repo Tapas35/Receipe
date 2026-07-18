@@ -1,0 +1,27 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+ul{
+    list-style-type: none;
+}
+
+.heading{
+    text-align: center;
+    color: rgb(244, 132, 20);
+    background-color: rgb(9, 9, 9);
+    padding: 20px;
+}
+.list{
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.list .list-item{
+    justify-content: center;
+}
+.para{
+    text-align: center;
+    color: blue;
+    font-size: larger;
+}
